@@ -61,11 +61,16 @@ Every engagement runs at least four months. [Apply to work with us →](https://
 <td width="33%" valign="top"><a href="https://www.wednesday.is/case-studies/gig-worker-prepaid-card-app/?utm_source=github&utm_medium=org-readme"><img src="https://www.wednesday.is/reviews/v/bhaskar-card.jpg" alt="Bhaskar Kode, founder, Bon Credit: 99.9% crash-free"></a><br><b>99.9% crash-free</b><br>“We had a 99.9% crash-free app across the platforms.”<br><sub>Bhaskar Kode, founder, Bon Credit</sub></td>
 <td width="33%" valign="top"><a href="https://www.wednesday.is/case-studies/squid-map-social-network/?utm_source=github&utm_medium=org-readme"><img src="https://www.wednesday.is/reviews/v/kevin-poster.jpg" alt="Kevin Satter, co-founder, Squid: Ready for market"></a><br><b>Ready for market</b><br>“Now we feel like we have a professional grade … product … that we can take out to market.”<br><sub>Kevin Satter, co-founder, Squid</sub></td>
 </tr>
+<tr>
+<td width="33%" valign="top"><a href="https://www.wednesday.is/case-studies/boring-marketing/?utm_source=github&utm_medium=org-readme"><img src="https://www.wednesday.is/reviews/v/james-poster.jpg" alt="James Dickerson, co-founder, Boring Marketing: A new revenue driver"></a><br><b>A new revenue driver</b><br>“Long term … this can be a really big revenue driver for us.”<br><sub>James Dickerson, co-founder, Boring Marketing</sub></td>
+<td width="33%" valign="top"><a href="https://www.wednesday.is/case-studies/pacenote-driving-app-carplay/?utm_source=github&utm_medium=org-readme"><img src="https://www.wednesday.is/reviews/v/rahul-poster.jpg" alt="Rahul, founder, Pacenote: Shipping at high velocity"></a><br><b>Shipping at high velocity</b><br>“That makes it really easy to ship at a high velocity … which helps you stay default alive.”<br><sub>Rahul, founder, Pacenote</sub></td>
+<td width="33%" valign="top"><a href="https://www.wednesday.is/case-studies/kunai-delivery-partner-15-years/?utm_source=github&utm_medium=org-readme"><img src="https://www.wednesday.is/reviews/v/sandeep-poster.jpg" alt="Sandeep Sood, CEO, Monsoon: 15 years and counting"></a><br><b>15 years and counting</b><br>“We’ve relied on him and his team to deliver time and time again for our most important clients.”<br><sub>Sandeep Sood, CEO, Monsoon</sub></td>
+</tr>
 </table>
 
-Sage collected over $50,000 in its first week, launching only to a waitlist of 100. Our own Off Grid AI reached 300,000 users on seven platforms, all organic, grown with Alfred. We've built for companies from startups to the Fortune 50, and founders rate us [4.8 on Clutch](https://clutch.co/profile/wednesday-solutions) across 25 reviews.
+Sage collected over $50,000 in its first week, launching only to a waitlist of 100. Our own Off Grid AI reached 300,000 users on seven platforms, all organic, grown with Alfred. We've built for companies from startups to the Fortune 50, Founders and leaders at 40 companies have reviewed us, 66 reviews in all and 32 of them on video, with a [4.8 on Clutch](https://clutch.co/profile/wednesday-solutions).
 
-[Watch every founder →](https://www.wednesday.is/reviews/?utm_source=github&utm_medium=org-readme) · [All case studies →](https://www.wednesday.is/case-studies/?utm_source=github&utm_medium=org-readme)
+[Watch all 66 reviews →](https://www.wednesday.is/reviews/?utm_source=github&utm_medium=org-readme) · [All case studies →](https://www.wednesday.is/case-studies/?utm_source=github&utm_medium=org-readme)
 
 ## Questions founders ask us
 
