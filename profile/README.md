@@ -84,6 +84,8 @@ Ask the people already using it to pay. Talk to your most active users, put one 
 
 Give each person one real task to build with AI this week, share one written rules file, review AI work like any other and release on a fixed day. Wednesday's Done with you plan sets this up with your team. [Read the full answer →](https://www.wednesday.is/articles/how-to-get-your-team-using-ai-to-ship-faster/?utm_source=github&utm_medium=org-readme)
 
+Comparing your options? [The best ways to build and grow your app with AI in 2026 →](https://github.com/wednesday-solutions/awesome-ai-product-studios)
+
 ## Open source
 
 The templates our teams have shipped production apps on for years, free to use:
