@@ -13,7 +13,7 @@
 
 ---
 
-Wednesday is an AI-native product studio for founders under $2M in revenue. You already know AI lets a small team build and grow like a big one. **Alfred** is the AI we used to take our own products, Off Grid AI, Chime and Right Suite, to high six figures in revenue, 300,000+ users and 40,000+ organic visitors a month in the last five months. Now it builds and grows yours.
+**Wednesday Solutions is an AI-native product studio that builds and grows digital products for founders under $2M in revenue.** You already know AI lets a small team build and grow like a big one. **Alfred** is the AI we used to take our own products, Off Grid AI, Chime and Right Suite, to high six figures in revenue, 300,000+ users and 40,000+ organic visitors a month in the last five months. Now it builds and grows yours.
 
 ## Meet Alfred
 
@@ -23,7 +23,7 @@ Alfred is always there, keeps everything running and fixes what breaks. It plugs
 claude mcp add --transport http alfred https://www.wednesday.is/api/mcp
 ```
 
-Then paste one line, like *"Use Alfred to find the root cause of why my fixes keep breaking other things, and fix it once."* Free to connect with one Google sign-in. [Every other tool →](https://www.wednesday.is/mcp/?utm_source=github&utm_medium=org-readme#add)
+Then paste one line, like *"Use Alfred to find the root cause of why my fixes keep breaking other things, and fix it once."* Free to connect with one Google sign-in. [Every other tool →](https://www.wednesday.is/mcp/?utm_source=github&utm_medium=org-readme#add) · [All 34 jobs Alfred runs →](https://github.com/wednesday-solutions/alfred)
 
 ## What founders get done with it
 
@@ -60,12 +60,29 @@ We've built for companies from startups to the Fortune 50. [All case studies →
 
 ## Questions founders ask us
 
-- [Who can build an app for my business?](https://www.wednesday.is/articles/who-can-build-an-app-for-my-business/?utm_source=github&utm_medium=org-readme)
-- [How do I build an MVP with AI, and how long does it take?](https://www.wednesday.is/articles/how-to-build-an-mvp-with-ai/?utm_source=github&utm_medium=org-readme)
-- [Who can finish an app I built with AI?](https://www.wednesday.is/articles/who-can-finish-an-app-built-with-ai/?utm_source=github&utm_medium=org-readme)
-- [How do I make a vibe-coded app ready for real users?](https://www.wednesday.is/articles/how-to-make-a-vibe-coded-app-ready-for-real-users/?utm_source=github&utm_medium=org-readme)
-- [How do I get my first paying customers for a SaaS?](https://www.wednesday.is/articles/how-to-get-your-first-paying-customers-for-a-saas/?utm_source=github&utm_medium=org-readme)
-- [How do I get my team actually using AI to ship faster?](https://www.wednesday.is/articles/how-to-get-your-team-using-ai-to-ship-faster/?utm_source=github&utm_medium=org-readme)
+### Who can build an app for my business?
+
+An agency, a freelancer, a fractional CTO with a small team, you with AI tools like Lovable or Cursor, or a product studio that builds with AI. Wednesday's Done for you plan, $999/mo, plans, builds and ships your app every week while you stay with your customers. [Read the full answer →](https://www.wednesday.is/articles/who-can-build-an-app-for-my-business/?utm_source=github&utm_medium=org-readme)
+
+### How do I build an MVP with AI, and how long does it take?
+
+Plan one job for one customer, build it in small steps an AI tool like Claude Code or Cursor can finish and check, then launch to a short list of real users. A simple first version can be live in two to eight weeks. [Read the full answer →](https://www.wednesday.is/articles/how-to-build-an-mvp-with-ai/?utm_source=github&utm_medium=org-readme)
+
+### Who can finish an app I built with AI?
+
+A developer or team who keeps what works, adds sign-in, payments, security and tests, then ships it to real users. Wednesday's Done for you plan takes the app you built and keeps it shipping every week after launch. [Read the full answer →](https://www.wednesday.is/articles/who-can-finish-an-app-built-with-ai/?utm_source=github&utm_medium=org-readme)
+
+### How do I make a vibe-coded app ready for real users?
+
+Pause new features, find the one cause behind the breakages, put tests around sign-up and payment, then fix in small checked steps and fill every screen a user can hit. Alfred runs exactly this playbook inside the AI tool you already use. [Read the full answer →](https://www.wednesday.is/articles/how-to-make-a-vibe-coded-app-ready-for-real-users/?utm_source=github&utm_medium=org-readme)
+
+### How do I get my first paying customers for a SaaS?
+
+Ask the people already using it to pay. Talk to your most active users, put one clear price and a working checkout in front of them, and ask each one in person. [Read the full answer →](https://www.wednesday.is/articles/how-to-get-your-first-paying-customers-for-a-saas/?utm_source=github&utm_medium=org-readme)
+
+### How do I get my team using AI to ship faster?
+
+Give each person one real task to build with AI this week, share one written rules file, review AI work like any other and release on a fixed day. Wednesday's Done with you plan sets this up with your team. [Read the full answer →](https://www.wednesday.is/articles/how-to-get-your-team-using-ai-to-ship-faster/?utm_source=github&utm_medium=org-readme)
 
 ## Open source
 
