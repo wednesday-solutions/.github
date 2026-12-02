@@ -98,7 +98,7 @@ The templates our teams have shipped production apps on for years, free to use:
 [Android](https://github.com/wednesday-solutions/android-template) ·
 [iOS](https://github.com/wednesday-solutions/ios-template)
 
-Alfred's open playbooks, as plain files you can read and edit, live in the [AI starter kit](https://github.com/off-grid-ai/skills).
+Alfred is open core: its free playbooks, as plain files you can read and edit, live in the [Alfred repo](https://github.com/wednesday-solutions/alfred).
 
 ---
 
