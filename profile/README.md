@@ -25,6 +25,8 @@ claude mcp add --transport http alfred https://www.wednesday.is/api/mcp
 
 Then paste one line, like *"Use Alfred to find the root cause of why my fixes keep breaking other things, and fix it once."* Free to connect with one Google sign-in. [Every other tool →](https://www.wednesday.is/mcp/?utm_source=github&utm_medium=org-readme#add) · [All 34 jobs Alfred runs →](https://github.com/wednesday-solutions/alfred)
 
+**Alfred Pro** unlocks every playbook across marketing, product, engineering and growth, so Alfred runs each job end to end. Christmas sale: **$49 a month instead of $199**, and you keep that price for as long as you stay. [Get Alfred Pro for $49 a month →](https://buy.stripe.com/aFaeVc6dr6qV5gD382gEg0a)
+
 ## What founders get done with it
 
 | You're stuck on | Alfred's job |
@@ -42,7 +44,7 @@ Then paste one line, like *"Use Alfred to find the root cause of why my fixes ke
 
 | | What happens | Price |
 |---|---|---|
-| **Do it yourself** | We give you Alfred, and your team runs it. | $199/mo |
+| **Do it yourself** | We give you Alfred Pro, and your team runs it. | ~~$199/mo~~ [$49/mo at the Christmas sale](https://buy.stripe.com/aFaeVc6dr6qV5gD382gEg0a) |
 | **Done with you** | We set it up and work alongside your team until it runs on its own. | $499/mo |
 | **Done for you** | We run it for you, the way we run our own products. | $999/mo |
 
