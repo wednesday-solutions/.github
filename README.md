@@ -20,10 +20,10 @@
 Alfred is always there, keeps everything running and fixes what breaks. It plugs into the AI tool you already use (Claude Code, Claude, ChatGPT, Cursor, Codex) and runs whole jobs across marketing, product, engineering and growth.
 
 ```bash
-claude mcp add --transport http alfred https://www.wednesday.is/api/mcp
+claude mcp add --scope user --transport http alfred https://www.wednesday.is/api/mcp
 ```
 
-Then paste one line, like *"Use Alfred to find the root cause of why my fixes keep breaking other things, and fix it once."* Free to connect with one Google sign-in. [Every other tool →](https://www.wednesday.is/mcp/?utm_source=github&utm_medium=org-readme#add) · [All 34 jobs Alfred runs →](https://github.com/wednesday-solutions/alfred)
+Then type `/mcp` in Claude Code, pick **alfred** and choose **Authenticate**. Paste one line, like *"Use Alfred to find the root cause of why my fixes keep breaking other things, and fix it once."* Free to connect with one Google sign-in. [Every other tool →](https://www.wednesday.is/mcp/?utm_source=github&utm_medium=org-readme#add) · [All 34 jobs Alfred runs →](https://github.com/wednesday-solutions/alfred)
 
 **Alfred Pro** unlocks every playbook across marketing, product, engineering and growth, so Alfred runs each job end to end. Christmas sale: **$49 a month instead of $199**, and you keep that price for as long as you stay. [Get Alfred Pro for $49 a month →](https://buy.stripe.com/28EcN49pDdTn4cz4c6gEg09?prefilled_promo_code=ALFREDXMAS)
 
