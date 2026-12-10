@@ -40,13 +40,12 @@ Then type `/mcp` in Claude Code, pick **alfred** and choose **Authenticate**. Pa
 
 [Type your problem and find your job →](https://www.wednesday.is/mcp/?utm_source=github&utm_medium=org-readme#jobs)
 
-## Three ways to work with us
+## Two ways to work with us
 
 | | What happens | Price |
 |---|---|---|
 | **Do it yourself** | We give you Alfred Pro, and your team runs it. | ~~$199/mo~~ [$49/mo at the Christmas sale](https://buy.stripe.com/28EcN49pDdTn4cz4c6gEg09?prefilled_promo_code=ALFREDXMAS) |
-| **Done with you** | We set it up and work alongside your team until it runs on its own. | $499/mo |
-| **Done for you** | We run it for you, the way we run our own products. | $999/mo |
+| **Partner** | We build Alfred around your business and run it for you, the way we run our own products. | ~~$4,500/mo~~ $1,500/mo at the Christmas offer |
 
 Every engagement runs at least four months. [Apply to work with us →](https://www.wednesday.is/?utm_source=github&utm_medium=org-readme)
 
@@ -78,7 +77,7 @@ Sage collected over $50,000 in its first week, launching only to a waitlist of 1
 
 ### Who can build an app for my business?
 
-An agency, a freelancer, a fractional CTO with a small team, you with AI tools like Lovable or Cursor, or a product studio that builds with AI. Wednesday's Done for you plan, $999/mo, plans, builds and ships your app every week while you stay with your customers. [Read the full answer →](https://www.wednesday.is/articles/who-can-build-an-app-for-my-business/?utm_source=github&utm_medium=org-readme)
+An agency, a freelancer, a fractional CTO with a small team, you with AI tools like Lovable or Cursor, or a product studio that builds with AI. Wednesday's Partner plan, $1,500/mo, plans, builds and ships your app every week while you stay with your customers. [Read the full answer →](https://www.wednesday.is/articles/who-can-build-an-app-for-my-business/?utm_source=github&utm_medium=org-readme)
 
 ### How do I build an MVP with AI, and how long does it take?
 
@@ -86,7 +85,7 @@ Plan one job for one customer, build it in small steps an AI tool like Claude Co
 
 ### Who can finish an app I built with AI?
 
-A developer or team who keeps what works, adds sign-in, payments, security and tests, then ships it to real users. Wednesday's Done for you plan takes the app you built and keeps it shipping every week after launch. [Read the full answer →](https://www.wednesday.is/articles/who-can-finish-an-app-built-with-ai/?utm_source=github&utm_medium=org-readme)
+A developer or team who keeps what works, adds sign-in, payments, security and tests, then ships it to real users. Wednesday's Partner plan takes the app you built and keeps it shipping every week after launch. [Read the full answer →](https://www.wednesday.is/articles/who-can-finish-an-app-built-with-ai/?utm_source=github&utm_medium=org-readme)
 
 ### How do I make a vibe-coded app ready for real users?
 
@@ -98,7 +97,7 @@ Ask the people already using it to pay. Talk to your most active users, put one 
 
 ### How do I get my team using AI to ship faster?
 
-Give each person one real task to build with AI this week, share one written rules file, review AI work like any other and release on a fixed day. Wednesday's Done with you plan sets this up with your team. [Read the full answer →](https://www.wednesday.is/articles/how-to-get-your-team-using-ai-to-ship-faster/?utm_source=github&utm_medium=org-readme)
+Give each person one real task to build with AI this week, share one written rules file, review AI work like any other and release on a fixed day. Wednesday's Partner plan sets this up with your team. [Read the full answer →](https://www.wednesday.is/articles/how-to-get-your-team-using-ai-to-ship-faster/?utm_source=github&utm_medium=org-readme)
 
 Comparing your options? [The best ways to build and grow your app with AI in 2026 →](https://github.com/wednesday-solutions/awesome-ai-product-studios)
 
