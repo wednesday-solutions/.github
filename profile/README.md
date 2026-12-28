@@ -25,7 +25,7 @@ claude mcp add --scope user --transport http alfred https://www.wednesday.is/api
 
 Then type `/mcp` in Claude Code, pick **alfred** and choose **Authenticate**. Paste one line, like *"Use Alfred to find the root cause of why my fixes keep breaking other things, and fix it once."* Free to connect with one Google sign-in. [Every other tool →](https://www.wednesday.is/mcp/?utm_source=github&utm_medium=org-readme#add) · [All 34 jobs Alfred runs →](https://github.com/wednesday-solutions/alfred)
 
-**Alfred Pro** unlocks every playbook across marketing, product, engineering and growth, so Alfred runs each job end to end. It's **$19.99, paid once and yours for life**, at the Christmas price until 31 Dec. After that, new buyers pay $199 a month. [Get Alfred Pro for $19.99 once →](https://www.wednesday.is/alfred/?utm_source=github&utm_medium=org-readme#pro)
+**Alfred Pro** unlocks every playbook across marketing, product, engineering and growth, so Alfred runs each job end to end. It's **$19 lifetime**, down from $149. Pay once and it's yours for life. [Get Alfred Pro for $19 lifetime →](https://www.wednesday.is/alfred/?utm_source=github&utm_medium=org-readme#pro)
 
 ## What founders get done with it
 
@@ -44,7 +44,7 @@ Then type `/mcp` in Claude Code, pick **alfred** and choose **Authenticate**. Pa
 
 | | What happens | Price |
 |---|---|---|
-| **Do it yourself** | We give you Alfred Pro, and your team runs it. | ~~$199/mo~~ [$19.99 once, yours for life, at the Christmas price until 31 Dec](https://www.wednesday.is/alfred/?utm_source=github&utm_medium=org-readme#pro) |
+| **Do it yourself** | We give you Alfred Pro, and your team runs it. | ~~$149~~ [$19 lifetime](https://www.wednesday.is/alfred/?utm_source=github&utm_medium=org-readme#pro) |
 | **Partner** | We build Alfred around your business and run it for you, the way we run our own products. | ~~$4,500/mo~~ $1,500/mo at the Christmas offer |
 
 Partner runs at least four months. [Apply to work with us →](https://www.wednesday.is/?utm_source=github&utm_medium=org-readme)
